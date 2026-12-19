@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Movie Updates</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#090d16;
+    color:white;
+    min-height:100vh;
+    padding:20px 12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:100%;
+    max-width:360px;
+    background:#151c2b;
+    border:1px solid #29344a;
+    border-radius:18px;
+    padding:24px 18px;
+    text-align:center;
+    box-shadow:0 8px 30px rgba(0,0,0,.5);
+}
+
+.top-title{
+    font-size:12px;
+    color:#ffbd45;
+    letter-spacing:2px;
+    margin-bottom:12px;
+    font-weight:bold;
+}
+
+h1{
+    font-size:25px;
+    color:#fff;
+    margin-bottom:18px;
+}
+
+.movie-image{
+    width:155px;
+    height:155px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #ffbd45;
+    box-shadow:0 0 20px rgba(255,189,69,.25);
+    margin-bottom:18px;
+}
+
+.tag{
+    display:inline-block;
+    background:#29344a;
+    color:#ffbd45;
+    font-size:12px;
+    padding:7px 14px;
+    border-radius:20px;
+    margin-bottom:16px;
+}
+
+.description{
+    color:#c6cbd5;
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:18px;
+}
+
+.details{
+    background:#202a3c;
+    border-radius:10px;
+    padding:13px;
+    margin-bottom:20px;
+    text-align:left;
+    font-size:13px;
+    line-height:2;
+    color:#ddd;
+}
+
+.details span{
+    color:#ffbd45;
+    font-weight:bold;
+}
+
+.join-btn{
+    display:block;
+    width:100%;
+    background:#229ED9;
+    color:white;
+    text-decoration:none;
+    padding:14px 10px;
+    border-radius:9px;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.join-btn:hover{
+    background:#168ac0;
+    transform:scale(1.02);
+}
+
+.footer{
+    color:#858d9d;
+    font-size:11px;
+    margin-top:18px;
+    line-height:1.5;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top-title">
+        WELCOME TO MOVIE WORLD
+    </div>
+
+    <!-- Movie Name -->
+    <h1>Movie Name</h1>
+
+    <!-- Circular Movie Image -->
+    <img
+        src="movie.jpg"
+        alt="Movie Poster"
+        class="movie-image"
+    >
+
+    <br>
+
+    <div class="tag">
+        🎬 MOVIE UPDATES
+    </div>
+
+    <!-- Description -->
+    <p class="description">
+        Welcome to our official Movie Updates Channel.
+        Join our Telegram channel to get movie news,
+        official trailers and release updates.
+    </p>
+
+    <!-- Movie Details -->
+    <div class="details">
+        <div><span>Movie:</span> Movie Name</div>
+        <div><span>Category:</span> Entertainment</div>
+        <div><span>Updates:</span> Movie News & Trailers</div>
+        <div><span>Platform:</span> Telegram</div>
+    </div>
+
+    <!-- Telegram Button -->
+    <a
+        href="https://t.me/YourChannel"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="join-btn"
+    >
+        ✈ JOIN TELEGRAM CHANNEL
+    </a>
+
+    <div class="footer">
+        Join our channel for official movie news and updates.
+        <br>
+        All rights belong to their respective owners.
+    </div>
+
+</div>
+
+</body>
+</html>
